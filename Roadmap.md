@@ -1,7 +1,7 @@
-## 0.4.X
+## 0.4.2+
 * Add unit tests ([#31](https://github.com/zembrodt/showtunes/issues/31))
-* Fix application being stuck in idle polling ([#30](https://github.com/zembrodt/showtunes/issues/30))
 * Improve HTTP request error handling ([#28](https://github.com/zembrodt/showtunes/issues/28))
+* Investigate ChangeDeviceIsActive action being dispatched every playback polling call ([#32](https://github.com/zembrodt/showtunes/issues/32))
 
 ## 0.5.0
 * Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
