@@ -6,7 +6,6 @@
 * Improve HTTP request error handling ([#28](https://github.com/zembrodt/showtunes/issues/28))
 * Prevent certain function calls within component templates ([#34](https://github.com/zembrodt/showtunes/issues/34))
 * Allow color picker input box to accept 3-digit hex ([#35](https://github.com/zembrodt/showtunes/issues/35))
-* Change devices icon based on current active device ([#38](https://github.com/zembrodt/showtunes/issues/38))
 
 ## 0.5.0
 * Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
