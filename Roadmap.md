@@ -1,11 +1,14 @@
-## 0.4.2
+## 0.4.2 (_Released_)
 * ~~Add unit tests~~ ([#31](https://github.com/zembrodt/showtunes/issues/31))
 * ~~Investigate ChangeDeviceIsActive action being dispatched every playback polling call~~ ([#32](https://github.com/zembrodt/showtunes/issues/32))
 
-## 0.4.3+
-* Improve HTTP request error handling ([#28](https://github.com/zembrodt/showtunes/issues/28))
-* Prevent certain function calls within component templates ([#34](https://github.com/zembrodt/showtunes/issues/34))
-* Allow color picker input box to accept 3-digit hex ([#35](https://github.com/zembrodt/showtunes/issues/35))
+## 0.4.3 (_Released_)
+* ~~Improve HTTP request error handling~~ ([#28](https://github.com/zembrodt/showtunes/issues/28))
+* ~~Prevent certain function calls within component templates~~ ([#34](https://github.com/zembrodt/showtunes/issues/34))
+* ~~Allow color picker input box to accept 3-digit hex~~ ([#35](https://github.com/zembrodt/showtunes/issues/35))
+
+## 0.4.4
+* Fix Spotify service not properly reauthenticating expired tokens on a Spotify API 401 response code (token expired) ([#42](https://github.com/zembrodt/showtunes/issues/42))
 
 ## 0.5.0
 * Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
