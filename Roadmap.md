@@ -7,8 +7,8 @@
 * ~~Prevent certain function calls within component templates~~ ([#34](https://github.com/zembrodt/showtunes/issues/34))
 * ~~Allow color picker input box to accept 3-digit hex~~ ([#35](https://github.com/zembrodt/showtunes/issues/35))
 
-## 0.4.4
-* Fix Spotify service not properly reauthenticating expired tokens on a Spotify API 401 response code (token expired) ([#42](https://github.com/zembrodt/showtunes/issues/42))
+## 0.4.4 (_Released_)
+* ~~Fix Spotify service not properly reauthenticating expired tokens on a Spotify API 401 response code (token expired)~~ ([#42](https://github.com/zembrodt/showtunes/issues/42))
 
 ## 0.5.0
 * Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
