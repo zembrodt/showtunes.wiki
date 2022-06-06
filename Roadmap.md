@@ -12,7 +12,7 @@
 
 ## 0.5.0
 * Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
-* On-screen lyrics ([#11](https://github.com/zembrodt/showtunes/issues/11))
+* ~~On-screen lyrics~~ ([#11](https://github.com/zembrodt/showtunes/issues/11)) - Closed due to current impracticality of costs to do this legally due to copyrights
 
 ## 0.5.X
 * Move Spotify OAuth to pop-up window ([#2](https://github.com/zembrodt/showtunes/issues/2))
