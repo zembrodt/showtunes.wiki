@@ -10,13 +10,15 @@
 ## 0.4.4 (_Released_)
 * ~~Fix Spotify service not properly reauthenticating expired tokens on a Spotify API 401 response code (token expired)~~ ([#42](https://github.com/zembrodt/showtunes/issues/42))
 
-## 0.5.0
-* Dynamic/customizable accent theming ([#5](https://github.com/zembrodt/showtunes/issues/5))
+## 0.5.0 (_Released_)
+* ~~Dynamic/customizable accent theming~~ ([#5](https://github.com/zembrodt/showtunes/issues/5))
 * ~~On-screen lyrics~~ ([#11](https://github.com/zembrodt/showtunes/issues/11)) - Closed due to current impracticality of costs to do this legally due to copyrights
 
 ## 0.5.X
 * Move Spotify OAuth to pop-up window ([#2](https://github.com/zembrodt/showtunes/issues/2))
 * Make long track info items scrollable ([#21](https://github.com/zembrodt/showtunes/issues/21))
+* Fix Spotify API returning 404 and not being handled ([#44](https://github.com/zembrodt/showtunes/issues/44))
+* Fix app not failing gracefully when certain environment variables are missing ([#45](https://github.com/zembrodt/showtunes/issues/45))
 
 ## 1.0.0
 * Implement Spotify SDK (at minimum), and possibly others ([#14](https://github.com/zembrodt/showtunes/issues/14))
