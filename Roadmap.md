@@ -20,5 +20,8 @@
 * Fix Spotify API returning 404 and not being handled ([#44](https://github.com/zembrodt/showtunes/issues/44))
 * Fix app not failing gracefully when certain environment variables are missing ([#45](https://github.com/zembrodt/showtunes/issues/45))
 
+## 0.6.0
+* Rework the formatting of the app to work on all screen sizes ([#47](https://github.com/zembrodt/showtunes/issues/47))
+
 ## 1.0.0
 * Implement Spotify SDK (at minimum), and possibly others ([#14](https://github.com/zembrodt/showtunes/issues/14))
