@@ -19,6 +19,7 @@
 * ~~Fix directly connecting to Spotify API's authentication endpoint not working~~ ([#48](https://github.com/zembrodt/showtunes/issues/48))
 * ~~Refactor to use both PKCE and non-PKCE authorization flows with Spotify~~
 * ~~Fix app not failing gracefully when certain environment variables are missing~~ ([#45](https://github.com/zembrodt/showtunes/issues/45))
+* ~~Fix Material theming duplicate styles warning issues~~ ([#51](https://github.com/zembrodt/showtunes/issues/51))
 
 ## 0.5.2 (_Released_)
 * ~~Fix unit test failures caused by `async` / `await`~~
@@ -27,8 +28,9 @@
 ## 0.5.X
 * Move Spotify OAuth to pop-up window ([#2](https://github.com/zembrodt/showtunes/issues/2))
 * Make long track info items scrollable ([#21](https://github.com/zembrodt/showtunes/issues/21))
-
 * Add translation files for on-screen text within the app ([#49](https://github.com/zembrodt/showtunes/issues/49))
+* Add logfile support and different logging levels ([#50](https://github.com/zembrodt/showtunes/issues/50))
+* Refactor auth flow to use token expiry to calculate when to refresh auth tokens ([#52](https://github.com/zembrodt/showtunes/issues/52))
 
 ## 0.6.0
 * Rework the formatting of the app to work on all screen sizes ([#47](https://github.com/zembrodt/showtunes/issues/47))
