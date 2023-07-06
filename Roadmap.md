@@ -14,12 +14,20 @@
 * ~~Dynamic/customizable accent theming~~ ([#5](https://github.com/zembrodt/showtunes/issues/5))
 * ~~On-screen lyrics~~ ([#11](https://github.com/zembrodt/showtunes/issues/11)) - Closed due to current impracticality of costs to do this legally due to copyrights
 
+## 0.5.1 (_Released_)
+* ~~Fix Spotify API returning 404 and not being handled~~ ([#44](https://github.com/zembrodt/showtunes/issues/44))
+* ~~Fix directly connecting to Spotify API's authentication endpoint not working~~ ([#48](https://github.com/zembrodt/showtunes/issues/48))
+* ~~Refactor to use both PKCE and non-PKCE authorization flows with Spotify~~
+* ~~Fix app not failing gracefully when certain environment variables are missing~~ ([#45](https://github.com/zembrodt/showtunes/issues/45))
+
+## 0.5.2 (_Released_)
+* ~~Fix unit test failures caused by `async` / `await`~~
+* ~~Fix CircleCI upload issues with Codecov~~
+
 ## 0.5.X
 * Move Spotify OAuth to pop-up window ([#2](https://github.com/zembrodt/showtunes/issues/2))
 * Make long track info items scrollable ([#21](https://github.com/zembrodt/showtunes/issues/21))
-* Fix Spotify API returning 404 and not being handled ([#44](https://github.com/zembrodt/showtunes/issues/44))
-* Fix app not failing gracefully when certain environment variables are missing ([#45](https://github.com/zembrodt/showtunes/issues/45))
-* Fix directly connecting to Spotify API's authentication endpoint not working ([#48](https://github.com/zembrodt/showtunes/issues/48))
+
 * Add translation files for on-screen text within the app ([#49](https://github.com/zembrodt/showtunes/issues/49))
 
 ## 0.6.0
