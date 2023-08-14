@@ -25,15 +25,18 @@
 * ~~Fix unit test failures caused by `async` / `await`~~
 * ~~Fix CircleCI upload issues with Codecov~~
 
-## 0.5.X
+## 0.6.0 (_Released_)
+* ~~Refactor dynamic album color into application~~ ([#55](https://github.com/zembrodt/showtunes/issues/55))
+* ~~Fix CircleCI build issues from Google Chrome version 115.x~~
+
+## 0.6.X
 * Move Spotify OAuth to pop-up window ([#2](https://github.com/zembrodt/showtunes/issues/2))
 * Make long track info items scrollable ([#21](https://github.com/zembrodt/showtunes/issues/21))
 * Add translation files for on-screen text within the app ([#49](https://github.com/zembrodt/showtunes/issues/49))
 * Add logfile support and different logging levels ([#50](https://github.com/zembrodt/showtunes/issues/50))
 * Refactor auth flow to use token expiry to calculate when to refresh auth tokens ([#52](https://github.com/zembrodt/showtunes/issues/52))
-* Refactor dynamic album color into application ([#55](https://github.com/zembrodt/showtunes/issues/55))
 
-## 0.6.0
+## 0.7.0
 * Rework the formatting of the app to work on all screen sizes ([#47](https://github.com/zembrodt/showtunes/issues/47))
 
 ## 1.0.0
